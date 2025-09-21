@@ -1,0 +1,31 @@
+Generate a prd in english for the folowoing program detailed in notes.txt @docs/notes.txt  
+
+place it in prd.md 
+
+move it to the docs folder 
+
+ change the prd so instead of hard coded numbers the program will ask for use input for the 2d dataset and   │
+│    the k times   
+
+generate a tasks.md with the required tasks in order to create this program  
+
+place it in docs
+
+based on @docs/tasks.md generate tasks.json so it will be viable as a gemini cli promt and place it in   │
+│    docs     
+
+use @docs/tasks.json to genetate the source code in src folder and limit each file for 300 lines
+
+in the prd change the generated dataset to be random values with no corelation between 0 to 1 
+
+now update tasks and tasks.json  
+
+fix the program according to @docs/tasks.json
+
+change the prd to display the dataset in cli after it was generated
+
+update tasks and tasks json accordingly
+
+update the program accordingly 
+
+generate readme file based on the program and inset it to @Readme.md
